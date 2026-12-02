@@ -14,3 +14,5 @@ hamburger.addEventListener(`click`, () => {
     root.classList.add(currentTheme);
     console.log(counter);
 });
+
+const profile = querySelector(`#profile`);
