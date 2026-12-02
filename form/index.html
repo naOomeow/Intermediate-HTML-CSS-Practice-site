@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header></header>
+    <main>
+    <div id="formContainer">
+        <div id="formHeading">
+            <h1>Create Account</h1>
+            <p>Join Midnight Adventure</p>
+        </div>
+
+        <form id="formMain" method="get">
+            <fieldset id="accountDetailsField">
+                <legend>Account Details</legend>
+                <label for="nameInputRegister">User Name : </label>
+                <input type="text" name="nameInputRegister" id="nameInputRegister" placeholder="username" 
+                required
+                minlength="3"
+                maxlength="20"
+                pattern=[A-Za-z0-9_]{3,20}
+                >
+
+                <label for="emailInputRegister">Email :</label>
+                <input type="email" name="emailInputRegister" id="emailInputRegister" placeholder="account@midnight.xy" required>
+
+                <label for="passwordInputRegister">Password : </label>
+                <input type="password" id="passwordInputRegister" name="passwordInputRegister" required minlength="8">
+            </fieldset>
+            <fieldset id="gamePrefrenceField">
+                <legend>Game Prefrences</legend>
+                <div id="genreDiv">
+                    <label for="genreOptionInputRegister">Genre : </label>
+                    <select name="genreOptionInputRegister"  id="genreOptionInputRegister">
+                    <option value="adventure">Adventure</option>
+                    <option value="action">Action</option>
+                    <option value="strategy">Strategy</option>
+                    </select>
+                </div>
+                <div id="modeDiv">
+                    <p>Game Mode :</p>
+                    <div id="radios">
+                        <label for="gameModeOptionRegisterSurvival">Survival</label>
+                        <input type="radio" name="gameModeOptionRegister" id="gameModeOptionRegisterSurvival" value="survival" required>
+                        <label for="gameModeOptionRegisterCreative">Creative</label>
+                        <input type="radio" name="gameModeOptionRegister" id="gameModeOptionRegisterCreative" value="creative" required>
+                    </div>
+                    <div id="checks">
+                        <input type="checkbox" name="gameModeMusicRegister" id="gameModeMusicRegister">
+                        <label for="gameModeMusicRegister">Enable music</label>
+                        <input type="checkbox" name="gameModeSubRegister" id="gameModeSubRegister">
+                        <label for="gameModeSubRegister">Enable subtitles</label>
+                    </div>
+                </div>
+                <div id="bioDiv">
+                    <label for="biographyRegister">Biography : </label>
+                    <textarea cols="30" rows="3" name="biographyRegister" id="biographyRegister" maxlength="200"></textarea>
+                </div>
+                <div>
+                    <label for="inputPrefferedTeam">Preffered Team: </label>
+                    <input type="number" min="0" max="4" id="inputPrefferedTeam" name="inputPrefferedTeam">
+                </div>
+            </fieldset>
+            <div id="submitRegister">
+                <button type="submit" class="submitFormButton buttons">Submit</button>
+                <button type="reset" class="restFormButton buttons">Reset</button>
+            </div>
+
+        </form>
+
+    </div>
+    </main>
+    <footer></footer>
+</body>
+</html>

@@ -1,0 +1,161 @@
+:root{
+    --Rosewater: #f4dbd6;
+    --Flamingo: #f0c6c6;
+    --Pink: #f5bde6;
+    --Mauve: #c6a0f6;
+    --Red: #ed8796;
+    --Maroon: #ee99a0;
+    --Peach: #f5a97f;
+    --Yellow: #eed49f;
+    --Green: #a6da95;
+    --Teal: #8bd5ca;
+    --Sky: #91d7e3;
+    --Sapphire: #7dc4e4;
+    --Blue: #8aadf4;
+    --Lavender: #b7bdf8;
+
+    --Text: #cad3f5;
+    --Subtext1: #b8c0e0;
+    --Subtext0: #a5adcb;
+
+    --Overlay2: #939ab7;
+    --Overlay1: #8087a2;
+    --Overlay0: #6e738d;
+
+    --Surface2: #5b6078;
+    --Surface1: #494d64;
+    --Surface0: #363a4f;
+
+    --Base: #24273a;
+    --Mantle: #1e2030;
+    --crust: #181926;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: monospace, sans-serif;
+}
+
+
+main{
+    background-color: var(--Base);
+    min-height: 100vh;
+    min-width: 100vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div, form, fieldset{
+    border: 1px solid var(--Mauve);
+    background-color: var(--Surface0);
+    padding: 10px;
+}
+
+legend, h1, h2, h3, h4, h5, h6, p, label, input, button, select{
+    color: var(--Text);
+    margin: 10px 0px;
+}
+
+select, button{
+    background-color: var(--Surface2);
+    padding: 3px 10px;
+}
+
+input{
+    background-color: var(--Mantle);
+    border: none;
+    padding: 5px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    accent-color:var(--Mauve);
+}
+
+#formContainer{
+    width: min(90%, 700px);    
+    padding: 10px;
+}
+
+#accountDetailsField{
+    display: flex;
+    flex-direction: column;
+}
+
+#accountDetailsField input{
+    width: min(90%, 700px);
+    padding: 0px 10px;
+    margin-left: 10px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    height: 30px;
+}
+
+#gamePrefrenceField{
+    display: flex;
+    width: min(90%, 700px);
+    flex-direction: column;
+    gap: 10px;
+}
+
+#modeDiv{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#modeDiv #radios label{
+    margin-left: 20px;
+}
+
+#modeDiv #checks input{
+    margin-left: 20px;
+}
+
+#bioDiv{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#bioDiv textarea{
+    background-color: var(--Base);
+    font-size: 1.3em;
+    overflow: auto;
+    color: var(--Text);
+    resize: none;
+}
+
+#submitRegister{
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.buttons{
+    flex: 1 1;
+    font-size: 30px;
+    border: 1px solid var(--Overlay0);
+    background-color: var(--Mauve);
+    color: var(--crust);
+    padding: 10px 0px;
+}
+
+input:user-valid{
+    border: 1px solid var(--Green);
+}
+input:user-invalid{
+    border: 1px solid var(--Red);
+}
+input:focus{
+    box-shadow: 0 0 10px 5px var(--Mauve);
+}
+label:has(+ input:required)::after{
+    content: '*';
+    color: var(--Red);
+}
